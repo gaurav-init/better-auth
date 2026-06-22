@@ -1,5 +1,20 @@
 # better-auth
 
+## 1.6.21
+
+### Patch Changes
+
+- [#10182](https://github.com/better-auth/better-auth/pull/10182) [`461ca6f`](https://github.com/better-auth/better-auth/commit/461ca6fd2453a2e145fa18a1df543e435e884701) Thanks [@bytaesu](https://github.com/bytaesu)! - Only store display username fallbacks as usernames when they pass username validation during email sign-up.
+
+- Updated dependencies []:
+  - @better-auth/core@1.6.21
+  - @better-auth/drizzle-adapter@1.6.21
+  - @better-auth/kysely-adapter@1.6.21
+  - @better-auth/memory-adapter@1.6.21
+  - @better-auth/mongo-adapter@1.6.21
+  - @better-auth/prisma-adapter@1.6.21
+  - @better-auth/telemetry@1.6.21
+
 ## 1.6.20
 
 ### Patch Changes
